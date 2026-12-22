@@ -1,0 +1,6 @@
+,solar_share_%,renewable_share_%,grid_intensity_g/kWh,emissions_MtCO2e,TWh_short_of_60%_renewables
+Solar flat at 2025 share,18.8,38.5,341.3,81.0,51.1
+"S-curve, 30% ceiling",29.2,48.9,280.3,66.5,26.2
+"S-curve, 40% ceiling",37.6,57.3,231.6,55.0,6.4
+"S-curve, 50% ceiling",45.1,64.8,188.0,44.6,0.0
+2025 actual (computed),18.8,42.7,302.2,58.9,

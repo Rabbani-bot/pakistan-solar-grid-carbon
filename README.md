@@ -2,7 +2,7 @@
 
 How has the rooftop and commercial solar boom (solar went from under 1% of generation in 2018 to about 19% in 2025) changed the carbon intensity of Pakistan's electricity, and where could it be by 2030?
 
-![mix_and_intensity](figures/mix_and_intensity.png)
+![Generation mix and grid carbon intensity, Pakistan 2000-2025](mix_and_intensity.png)
 
 ## Key results
 - Grid intensity **peaked at 486 g CO₂-eq/kWh in 2017** (coal build-out) and **fell to 347 g/kWh in 2025 (−29%)**, while generation grew 50%.
